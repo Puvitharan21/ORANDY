@@ -104,44 +104,6 @@ const HeroSection = ({
                         {subtitle}
                     </p>
 
-                    <div style={{
-                        backgroundColor: 'rgba(255, 255, 255, 0.65)', backdropFilter: 'blur(16px)', WebkitBackdropFilter: 'blur(16px)', border: '1px solid rgba(255, 255, 255, 0.7)',
-                        padding: '8px',
-                        borderRadius: '8px',
-                        display: 'flex',
-                        maxWidth: '400px',
-                        boxShadow: '0 8px 32px rgba(0,0,0,0.2)'
-                    }}>
-                        <input
-                            type="text"
-                            placeholder="What can we help you with today?"
-                            value={query}
-                            onChange={(e) => setQuery(e.target.value)}
-                            onKeyDown={handleSearch}
-                            style={{
-                                flex: 1,
-                                border: 'none',
-                                padding: '12px 16px',
-                                fontSize: '16px',
-                                outline: 'none',
-                                color: '#333'
-                            }}
-                        />
-                        <button
-                            onClick={handleSearch}
-                            style={{
-                                backgroundColor: 'var(--color-primary)',
-                                color: 'white',
-                                padding: '12px 24px',
-                                borderRadius: '6px',
-                                fontWeight: '600',
-                                border: 'none',
-                                cursor: 'pointer'
-                            }}
-                        >
-                            Search
-                        </button>
-                    </div>
                 </div>
 
                 <div style={{ flex: '1 1 300px', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>

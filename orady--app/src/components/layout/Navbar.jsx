@@ -10,7 +10,6 @@ const Navbar = () => {
     const { userType, profile, logout, partnerData } = useUser();
     const navigate = useNavigate();
     const [isMenuOpen, setIsMenuOpen] = useState(false);
-    const [isSearchOpen, setIsSearchOpen] = useState(false);
     const [isProfileOpen, setIsProfileOpen] = useState(false);
 
     const profileRef = useRef(null);
@@ -79,10 +78,11 @@ const Navbar = () => {
                             borderRadius: '16px',
                             display: 'flex',
                             alignItems: 'center',
-                            padding: '8px 16px',
+                            padding: '0',
+                            overflow: 'hidden',
                             textDecoration: 'none'
                         }}>
-                            <img src="/logo.png" alt="ORADY" style={{ height: '32px', objectFit: 'contain' }} />
+                            <img src="/logo.png" alt="ORADY" style={{ height: '48px', width: 'auto', objectFit: 'cover' }} />
                         </Link>
                     </div>
 
@@ -257,26 +257,6 @@ const Navbar = () => {
                                 </Link>
                             </div>
                         )}
-
-                        <button
-                            onClick={() => setIsSearchOpen(true)}
-                            style={{
-                                pointerEvents: 'auto',
-                                backgroundColor: 'rgba(255, 255, 255, 0.95)',
-                                backdropFilter: 'blur(12px)',
-                                WebkitBackdropFilter: 'blur(12px)',
-                                border: '1px solid rgba(226, 232, 240, 0.9)',
-                                borderRadius: '16px',
-                                boxShadow: '0 4px 14px rgba(0, 0, 0, 0.06)',
-                                display: 'flex',
-                                alignItems: 'center',
-                                justifyContent: 'center',
-                                padding: '11px',
-                                cursor: 'pointer'
-                            }}
-                        >
-                            <Search size={20} color="#333" />
-                        </button>
                     </div>
                 </div>
 
@@ -291,7 +271,6 @@ const Navbar = () => {
                 `}</style>
             </nav>
             <MegaMenu isOpen={isMenuOpen} onClose={() => setIsMenuOpen(false)} />
-            <GlobalSearch isOpen={isSearchOpen} onClose={() => setIsSearchOpen(false)} />
         </>
     );
 };

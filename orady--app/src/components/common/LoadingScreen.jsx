@@ -107,9 +107,10 @@ const LoadingScreen = ({ message }) => {
                         opacity: { duration: 0.5 }
                     }}
                     style={{
-                        width: '65%',
-                        height: '65%',
-                        objectFit: 'contain',
+                        width: '100%',
+                        height: '100%',
+                        borderRadius: '50%',
+                        objectFit: 'cover',
                         zIndex: 10,
                         filter: 'drop-shadow(0 10px 25px rgba(0, 0, 0, 0.15))'
                     }}
